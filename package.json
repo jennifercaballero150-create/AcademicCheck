@@ -1,0 +1,12 @@
+{
+  "name":"academiccheck-frontend",
+  "scripts":{"dev":"vite","build":"vite build"},
+  "dependencies":{
+    "react":"latest",
+    "react-dom":"latest",
+    "axios":"latest",
+    "react-router-dom":"latest",
+    "typescript":"latest",
+    "vite":"latest"
+  }
+}

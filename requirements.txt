@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+alembic
+python-dotenv
+python-jose
+passlib[bcrypt]
+python-multipart
+pymupdf
+python-docx
+scikit-learn
+reportlab
+pytest
+httpx
